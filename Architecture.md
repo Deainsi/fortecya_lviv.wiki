@@ -1,4 +1,5 @@
 The architecture  involves a typical client-server model with a RESTful API. 
+![image](https://github.com/Deainsi/fortecya_lviv/assets/80642336/86e7291a-28f2-446a-aaaa-b1be8f673ece)
 
 ### Frontend (React)
 **Description**: The user interface is developed using React, providing an interactive and responsive user experience.
@@ -41,4 +42,4 @@ The React frontend requests the comparison results from the backend using API ca
 The frontend renders the comparison results obtained from the backend and displays it to the user.
 
 
-![image](https://github.com/Deainsi/fortecya_lviv/assets/80642336/86e7291a-28f2-446a-aaaa-b1be8f673ece)
+
